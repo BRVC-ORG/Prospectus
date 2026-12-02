@@ -17,6 +17,11 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 # Month of December 2026
 
+2 December
+
+- decentralized Chains Ethical Hacking (dCEH) physical/digital certificate example(s)
+    - https://share.gemini.google/YIoWKfhf3xVH
+
 1 December
 
 - AI/ML Notes (16 August 2020, 5 July 2023, 16 November 2026)
