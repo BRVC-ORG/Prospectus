@@ -15,6 +15,13 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 # Prospectus continued from aforementioned Google Doc/PDF:
 
+# Month of December 2026
+
+1 December
+
+- AI/ML Notes (16 August 2020, 5 July 2023, 16 November 2026)
+    - https://www.icloud.com/notes/026wbZQ4m410GCOZPc5fg4EjA
+
 # Month of November 2026
 
 16 November
