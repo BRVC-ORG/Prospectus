@@ -17,6 +17,11 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 # Month of December 2026
 
+4 December
+
+- Universal Building Identifier on blockchain, multi-blockchain(s)
+    - Ability to identify and invest/share ownership in part(s) of or entire building(s), material(s) which make up said building(s)
+
 3 December
 
 - Gemini Seattle-based VCs prompt
