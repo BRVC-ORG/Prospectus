@@ -1,4 +1,4 @@
-A research, manufacturing and development ventures company, focusing on digital assets and web5 architecture, with an organizational structure to be located in the American State of Washington (Ventures, R&D) and the 'Blockchain State,’ Texas. Forward-looking statements not meant as securities of any kind.
+A research, manufacturing and development ventures startup, focusing on digital assets and web5 architecture, with an organizational structure to be located in the American State of Washington (Ventures, R&D) and the 'Blockchain State,’ Texas. Forward-looking statements not meant as securities of any kind.
 
 This Prospectus is a fully-exhaustive, running document that functions as both a tactical roadmap for Bitcoin Research & Ventures Company and a chronological, highly-transparent log of the company's activities. 
 
