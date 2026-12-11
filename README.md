@@ -17,6 +17,12 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 # Month of December 2026
 
+11 December
+
+- Saved both RodBeck repositories to the Way Back machine
+    - https://web.archive.org/web/20261211214130/https://github.com/BRVC-ORG/RodBeck
+    - https://web.archive.org/web/20261211214419/https://github.com/satoshiofficial/RodBeck
+
 9 December
 
 - Claude DOROTHY description (December, August 2026)
