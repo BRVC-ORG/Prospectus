@@ -22,6 +22,8 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 - Saved both RodBeck repositories to the Way Back machine
     - https://web.archive.org/web/20261211214130/https://github.com/BRVC-ORG/RodBeck
     - https://web.archive.org/web/20261211214419/https://github.com/satoshiofficial/RodBeck
+- Handwriting example (iPadOS, Apple Pen, 10 July 2020)
+    - https://github.com/satoshiofficial/Proof-of-IdentityComplementary/blob/main/handwriting%20example.PNG
 
 9 December
 
