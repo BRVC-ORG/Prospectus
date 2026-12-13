@@ -19,6 +19,9 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 12 December
 
+- Multidomain, multigenerative Environs app for musicians, artists
+    - From 2023 notes
+
 - dCEH (decentralized Chains Ethical Hacking) certification hypothetical exam study material(s)
     - https://share.gemini.google/I8TFkxz28Ibb
 
