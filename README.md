@@ -17,6 +17,11 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 # Month of December 2026
 
+12 December
+
+- dCEH (decentralized Chains Ethical Hacking) hypothetical exam study material(s)
+    - https://share.gemini.google/I8TFkxz28Ibb
+
 11 December
 
 - Saved both RodBeck repositories to the Way Back machine
