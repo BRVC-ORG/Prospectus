@@ -17,6 +17,11 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 # Month of December 2026
 
+26 December
+
+- About BRVC page from new deck
+    - https://github.com/BRVC-ORG/Prospectus/blob/848b6542ca067fb4c072e8d336276538fa1df452/IMG_1297.jpeg
+
 12 December
 
 - Multidomain, multigenerative Environs app for musicians, artists
