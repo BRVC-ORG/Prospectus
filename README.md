@@ -19,6 +19,8 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 26 December
 
+- Added dCEH/dCELL commit to arcOracle (part of DOROTHY) repository, for lite r&d purpose(s)
+    - https://github.com/BRVC-ORG/arcOracle/commit/10867b90a9d7a6706e87e641cb515e60a55746da
 - About BRVC page from new deck
     - https://github.com/BRVC-ORG/Prospectus/blob/848b6542ca067fb4c072e8d336276538fa1df452/IMG_1297.jpeg
 
