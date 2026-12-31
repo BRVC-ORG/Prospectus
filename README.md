@@ -17,6 +17,11 @@ https://docs.google.com/document/d/17HNGVvbst7U0mqlk-bI3Eh1wsxz46iUWUreLnyiK8zE/
 
 # Month of December 2026
 
+31 December
+
+- Publicly running Windows Server 2008 (.winserver2008) directly on-chain as a Layer 1/Layer 2 execution environment or as a production-grade L1/L2 oracle
+    - https://share.gemini.google/xVY0QnIFuexz
+
 26 December
 
 - Added dCEH/dCELL commit to arcOracle (part of DOROTHY) repository, for lite r&d purpose(s)
